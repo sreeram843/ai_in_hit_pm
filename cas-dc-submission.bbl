@@ -1,0 +1,338 @@
+\begin{thebibliography}{36}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{Afzal et~al.(2025)Afzal, French, Bilbrey and Faruki}]{afzal2025}
+\bibinfo{author}{Afzal, M.}, \bibinfo{author}{French, K.E.},
+  \bibinfo{author}{Bilbrey, L.E.}, \bibinfo{author}{Faruki, A.A.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Artificial intelligence in the clinic: Creating
+  harmony or just adding noise?}
+\newblock \bibinfo{journal}{American Society of Clinical Oncology Educational
+  Book} \bibinfo{volume}{45}, \bibinfo{pages}{e481490}.
+\newblock \URLprefix
+  \url{https://ascopubs.org/doi/pdfdirect/10.1200/EDBK-25-481490}.
+%Type = Article
+\bibitem[{Ahmad et~al.(2021)Ahmad, Rahim, Zubair and Abdul-Ghafar}]{ahmad2021}
+\bibinfo{author}{Ahmad, Z.}, \bibinfo{author}{Rahim, S.},
+  \bibinfo{author}{Zubair, M.}, \bibinfo{author}{Abdul-Ghafar, J.},
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Artificial intelligence (ai) in medicine, current
+  applications and future role with special emphasis on its potential and
+  promise in pathology: present and future impact, obstacles including costs
+  and acceptance among pathologists, practical and philosophical
+  considerations. a comprehensive review}.
+\newblock \bibinfo{journal}{Diagnostic Pathology} \bibinfo{volume}{16},
+  \bibinfo{pages}{24}.
+\newblock \URLprefix
+  \url{https://link.springer.com/content/pdf/10.1186/s13000-021-01085-4.pdf}.
+%Type = Article
+\bibitem[{Ahmed et~al.(2023)Ahmed, Spooner, Isherwood, Lane, Orrock and
+  Dennison}]{ahmed2023}
+\bibinfo{author}{Ahmed, M.I.}, \bibinfo{author}{Spooner, B.},
+  \bibinfo{author}{Isherwood, J.}, \bibinfo{author}{Lane, M.},
+  \bibinfo{author}{Orrock, E.}, \bibinfo{author}{Dennison, A.},
+  \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Barriers to ai implementation in healthcare:
+  systematic review}.
+\newblock \bibinfo{journal}{Cureus} \bibinfo{volume}{15},
+  \bibinfo{pages}{e46454}.
+\newblock \URLprefix
+  \url{https://nap.nationalacademies.org/read/29087/chapter/11?utm_source}.
+%Type = Article
+\bibitem[{Albahri et~al.(2023)Albahri, Duhaim, Fadhel, Alnoor, Baqer, Alzubaidi
+  and et~al.}]{albahri2023}
+\bibinfo{author}{Albahri, A.S.}, \bibinfo{author}{Duhaim, A.M.},
+  \bibinfo{author}{Fadhel, M.A.}, \bibinfo{author}{Alnoor, A.},
+  \bibinfo{author}{Baqer, N.S.}, \bibinfo{author}{Alzubaidi, L.},
+  \bibinfo{author}{et~al.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Trustworthy and explainable ai in healthcare:
+  quality, bias, and data fusion}.
+\newblock \bibinfo{journal}{Information Fusion} \bibinfo{volume}{96},
+  \bibinfo{pages}{156--191}.
+\newblock \URLprefix
+  \url{https://nap.nationalacademies.org/read/29087/chapter/11?utm_source}.
+%Type = Article
+\bibitem[{Allam(2025)}]{allam2025}
+\bibinfo{author}{Allam, H.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Prescribing the future: The role of artificial
+  intelligence in pharmacy}.
+\newblock \bibinfo{journal}{Information} \bibinfo{volume}{16},
+  \bibinfo{pages}{131}.
+\newblock \URLprefix \url{https://www.mdpi.com/2078-2489/16/2/131}.
+%Type = Article
+\bibitem[{Almeida et~al.(2023)Almeida, Schertel~Mendes and
+  Doneda}]{almeida2023}
+\bibinfo{author}{Almeida, V.}, \bibinfo{author}{Schertel~Mendes, L.},
+  \bibinfo{author}{Doneda, D.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{On the development of ai governance frameworks}.
+\newblock \bibinfo{journal}{IEEE Internet Computing} \bibinfo{volume}{27},
+  \bibinfo{pages}{70--74}.
+\newblock \URLprefix
+  \url{https://nap.nationalacademies.org/read/29087/chapter/11?utm_source}.
+%Type = Article
+\bibitem[{Bajwa et~al.(2021)Bajwa, Munir, Nori and Williams}]{bajwa2021}
+\bibinfo{author}{Bajwa, J.}, \bibinfo{author}{Munir, U.},
+  \bibinfo{author}{Nori, A.}, \bibinfo{author}{Williams, B.},
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Artificial intelligence in healthcare: transforming
+  the practice of medicine}.
+\newblock \bibinfo{journal}{Future Healthcare Journal} \URLprefix
+  \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC8285156/}.
+%Type = Article
+\bibitem[{Band et~al.(2023)Band, Yarahmadi, Hsu, Biyari, Sookhak, Ameri and
+  et~al.}]{band2023}
+\bibinfo{author}{Band, S.S.}, \bibinfo{author}{Yarahmadi, A.},
+  \bibinfo{author}{Hsu, C.C.}, \bibinfo{author}{Biyari, M.},
+  \bibinfo{author}{Sookhak, M.}, \bibinfo{author}{Ameri, R.},
+  \bibinfo{author}{et~al.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Application of explainable artificial intelligence in
+  medical health: A systematic review of interpretability methods}.
+\newblock \bibinfo{journal}{Informatics in Medicine Unlocked}
+  \bibinfo{volume}{40}, \bibinfo{pages}{101286}.
+\newblock \URLprefix
+  \url{https://www.sciencedirect.com/science/article/pii/S2352914823001302}.
+%Type = Article
+\bibitem[{Batool et~al.(2025)Batool, Zowghi and Bano}]{batool2025}
+\bibinfo{author}{Batool, A.}, \bibinfo{author}{Zowghi, D.},
+  \bibinfo{author}{Bano, M.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Ai governance: a systematic literature review}.
+\newblock \bibinfo{journal}{AI and Ethics} , \bibinfo{pages}{1--15}\URLprefix
+  \url{https://link.springer.com/content/pdf/10.1007/s43681-024-00653-w.pdf}.
+%Type = Article
+\bibitem[{Brown(2022)}]{brown2022}
+\bibinfo{author}{Brown, S.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Promulgating poverty: How ai technology exacerbates
+  poverty issues in public programs}.
+\newblock \bibinfo{journal}{N Ky L Rev.} \bibinfo{volume}{49},
+  \bibinfo{pages}{267}.
+\newblock \URLprefix
+  \url{https://heinonline.org/hol-cgi-bin/get_pdf.cgi?handle=hein.journals/nkenlr49&section=15}.
+%Type = Misc
+\bibitem[{Curlee(2024)}]{curlee2024}
+\bibinfo{author}{Curlee, W.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{How is ai impacting project management? humans still
+  needed}.
+\newblock \URLprefix
+  \url{https://www.apu.apus.edu/area-of-study/business-and-management/resources/how-is-ai-impacting-project-management/?utm_source}.
+%Type = Misc
+\bibitem[{Felicetti(2024)}]{felicetti2024}
+\bibinfo{author}{Felicetti, A.M.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Artificial intelligence and project management}.
+\newblock \URLprefix
+  \url{https://www.sciencedirect.com/science/article/pii/S2444569X24000842?utm_source}.
+%Type = Article
+\bibitem[{Georgiev(2024)}]{georgiev2024}
+\bibinfo{author}{Georgiev, S.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{The role of artificial intelligence technologies in
+  supply chain project management}.
+\newblock \bibinfo{journal}{Taylor and Francis Online} \URLprefix
+  \url{https://www.tandfonline.com/doi/full/10.1080/16258312.2024.2384823?utm_source}.
+%Type = Article
+\bibitem[{Ghosh et~al.(2025)Ghosh, Saini and Barad}]{ghosh2025}
+\bibinfo{author}{Ghosh, A.}, \bibinfo{author}{Saini, A.},
+  \bibinfo{author}{Barad, H.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Transforming healthcare in india: The role of
+  artificial intelligence and regulatory frameworks for sustainable growth}.
+\newblock \bibinfo{journal}{World Medical and Health Policy} \URLprefix
+  \url{https://onlinelibrary.wiley.com/doi/abs/10.1002/wmh3.70015}.
+%Type = Article
+\bibitem[{Greenhalgh et~al.(2025)Greenhalgh, Guo and Yeowell}]{greenhalgh2025}
+\bibinfo{author}{Greenhalgh, S.}, \bibinfo{author}{Guo, L.},
+  \bibinfo{author}{Yeowell, G.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{'in the midst of every crisis, lies great
+  opportunity': Perceptions of the future use of artificial intelligence in the
+  uk nhs primary care}.
+\newblock \bibinfo{journal}{Musculoskeletal Care} \bibinfo{volume}{23},
+  \bibinfo{pages}{e70092}.
+\newblock \URLprefix
+  \url{https://onlinelibrary.wiley.com/doi/pdf/10.1002/msc.70092}.
+%Type = Incollection
+\bibitem[{Huang(2025)}]{huang2025}
+\bibinfo{author}{Huang, K.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Ai agents in healthcare}, in:
+  \bibinfo{booktitle}{Agentic AI: Theories and Practices}.
+  \bibinfo{publisher}{Springer Nature Switzerland}, \bibinfo{address}{Cham},
+  pp. \bibinfo{pages}{303--321}.
+\newblock \URLprefix
+  \url{https://link.springer.com/chapter/10.1007/978-3-031-90026-6_10}.
+%Type = Misc
+\bibitem[{Insider(2025)}]{businessinsider2025}
+\bibinfo{author}{Insider, B.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Cedars-sinai’s ai tool delivered 24/7 care to
+  42,000 patients}.
+\newblock \URLprefix
+  \url{https://www.businessinsider.com/cedars-sinai-la-healthcare-organization-ai-platform-patient-care-treatment-2025-7?utm_source}.
+%Type = Article
+\bibitem[{Khalifa and Albadawy(2024)}]{khalifa2024}
+\bibinfo{author}{Khalifa, M.}, \bibinfo{author}{Albadawy, M.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Ai in diagnostic imaging: revolutionising accuracy
+  and efficiency}.
+\newblock \bibinfo{journal}{Computer Methods and Programs in Biomedicine
+  Update} \bibinfo{volume}{5}, \bibinfo{pages}{100146}.
+\newblock \URLprefix
+  \url{https://www.sciencedirect.com/science/article/pii/S2666990024000132}.
+%Type = Article
+\bibitem[{Limb(2025)}]{limb2025}
+\bibinfo{author}{Limb, M.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Microsoft claims ai tool can outperform doctors in
+  diagnostic accuracy}.
+\newblock \bibinfo{journal}{BMJ} \bibinfo{volume}{390}, \bibinfo{pages}{r1385}.
+\newblock \URLprefix \url{https://www.bmj.com/content/390/bmj.r1385.short}.
+%Type = Article
+\bibitem[{Matheny(2025)}]{matheny2025}
+\bibinfo{author}{Matheny, M.E.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Strategic areas for safe, effective, and trustworthy
+  use of ai in healthcare}.
+\newblock \bibinfo{journal}{Health Affairs} \URLprefix
+  \url{https://www.healthaffairs.org/doi/10.1377/hlthaff.2024.01003?utm_source=chatgpt.com}.
+%Type = Article
+\bibitem[{Meskó(2023a)}]{mesko2023a}
+\bibinfo{author}{Meskó, B.}, \bibinfo{year}{2023}a.
+\newblock \bibinfo{title}{The impact of multimodal large language models on
+  health care’s future}.
+\newblock \bibinfo{journal}{Journal of Medical Internet Research}
+  \bibinfo{volume}{25}, \bibinfo{pages}{e52865}.
+\newblock \URLprefix \url{https://www.jmir.org/2023/1/e52865/}.
+%Type = Article
+\bibitem[{Meskó(2023b)}]{mesko2023b}
+\bibinfo{author}{Meskó, B.}, \bibinfo{year}{2023}b.
+\newblock \bibinfo{title}{The imperative for regulatory oversight of generative
+  ai in healthcare}.
+\newblock \bibinfo{journal}{npj Digital Medicine} \URLprefix
+  \url{https://en.wikipedia.org/wiki/Bertalan_Mesk%C3%B3?utm_source}.
+%Type = Article
+\bibitem[{Minssen et~al.(2023)Minssen, Vayena and Cohen}]{minssen2023}
+\bibinfo{author}{Minssen, T.}, \bibinfo{author}{Vayena, E.},
+  \bibinfo{author}{Cohen, I.G.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{The challenges for regulating medical use of chatgpt
+  and other large language models}.
+\newblock \bibinfo{journal}{JAMA} \bibinfo{volume}{330},
+  \bibinfo{pages}{315--316}.
+\newblock \URLprefix
+  \url{https://www.nature.com/articles/s41746-023-00873-0.pdf}.
+%Type = Article
+\bibitem[{Nenni(2024)}]{nenni2024}
+\bibinfo{author}{Nenni, M.E.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{How artificial intelligence will transform project
+  risk management}.
+\newblock \bibinfo{journal}{Journal of Cleaner Production} \URLprefix
+  \url{https://link.springer.com/article/10.1007/s11301-024-00418-z?utm_source}.
+%Type = Misc
+\bibitem[{Nieto-Rodriguez and Vargas(2023)}]{nieto-rodriguez2023}
+\bibinfo{author}{Nieto-Rodriguez, A.}, \bibinfo{author}{Vargas, R.V.},
+  \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{How ai will transform project management}.
+\newblock \URLprefix
+  \url{https://hbr.org/2023/02/how-ai-will-transform-project-management?registration=success&utm_source}.
+%Type = Article
+\bibitem[{Pasumarthy et~al.(2024)Pasumarthy, Katam, Neella and
+  Mylavarapu}]{pasumarthy2024}
+\bibinfo{author}{Pasumarthy, S.M.}, \bibinfo{author}{Katam, D.},
+  \bibinfo{author}{Neella, K.}, \bibinfo{author}{Mylavarapu, S.G.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Artificial intelligence in the diagnosis of
+  parkinson's disease}.
+\newblock \bibinfo{journal}{Journal of Pharma Insights and Research}
+  \bibinfo{volume}{2}, \bibinfo{pages}{001--006}.
+\newblock \URLprefix
+  \url{https://jopir.in/index.php/journals/article/download/235/198}.
+%Type = Article
+\bibitem[{Philippe et~al.(2022)Philippe, Sikder, Jackson, Koblanski, Liow,
+  Pilarinos and Vasarhelyi}]{philippe2022}
+\bibinfo{author}{Philippe, T.J.}, \bibinfo{author}{Sikder, N.},
+  \bibinfo{author}{Jackson, A.}, \bibinfo{author}{Koblanski, M.E.},
+  \bibinfo{author}{Liow, E.}, \bibinfo{author}{Pilarinos, A.},
+  \bibinfo{author}{Vasarhelyi, K.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Digital health interventions for delivery of mental
+  health care: systematic and comprehensive meta-review}.
+\newblock \bibinfo{journal}{JMIR mental health} \bibinfo{volume}{9},
+  \bibinfo{pages}{e35159}.
+\newblock \URLprefix \url{https://mental.jmir.org/2022/5/e35159}.
+%Type = Misc
+\bibitem[{Prasetyo(2024)}]{prasetyo2024}
+\bibinfo{author}{Prasetyo, M.L.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Artificial intelligence in open innovation project
+  management}.
+\newblock \URLprefix
+  \url{https://www.sciencedirect.com/journal/journal-of-open-innovation-technology-market-and-complexity}.
+%Type = Article
+\bibitem[{SAGE(2024)}]{sage2024}
+\bibinfo{author}{SAGE}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Artificial intelligence and project management:
+  Empirical systematic review}.
+\newblock \bibinfo{journal}{SAGE Journals} \URLprefix
+  \url{https://journals.sagepub.com/doi/10.1177/87569728231225198?utm_source}.
+%Type = Article
+\bibitem[{Salimimoghadam(2025)}]{salimimoghadam2025}
+\bibinfo{author}{Salimimoghadam, S.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{The rise of artificial intelligence in project
+  management}.
+\newblock \bibinfo{journal}{Buildings} \URLprefix
+  \url{https://www.mdpi.com/3248436}.
+%Type = Book
+\bibitem[{Santosh and Gaur(2022)}]{santosh2022}
+\bibinfo{author}{Santosh, K.C.}, \bibinfo{author}{Gaur, L.},
+  \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Artificial intelligence and machine learning in
+  public healthcare: Opportunities and societal impact}.
+\newblock \bibinfo{publisher}{Springer Nature}.
+\newblock \URLprefix
+  \url{https://books.google.com/books?hl=en&lr=&id=bWRXEAAAQBAJ&oi=fnd&pg=PR7&dq=NCBI+Bookshelf+(2025).+2025+Watch+List:+Artificial+Intelligence+in+Health+Care.&ots=2IIrSJErYt&sig=8ZZNWvcZAtx7VUrlmTmKA6GR7Ok}.
+%Type = Misc
+\bibitem[{Shaik et~al.(2023)Shaik, Tao, Higgins, Li, Gururajan, Zhou and
+  Acharya}]{shaik2023}
+\bibinfo{author}{Shaik, T.}, \bibinfo{author}{Tao, X.},
+  \bibinfo{author}{Higgins, N.}, \bibinfo{author}{Li, L.},
+  \bibinfo{author}{Gururajan, R.}, \bibinfo{author}{Zhou, X.},
+  \bibinfo{author}{Acharya, U.R.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Remote patient monitoring using artificial
+  intelligence: current state, applications, and challenges}.
+\newblock \URLprefix \url{https://arxiv.org/abs/2301.10009}.
+%Type = Book
+\bibitem[{Sharma et~al.(2024)Sharma, Chanderwal, Tyagi and
+  Upadhyay}]{sharma2024}
+\bibinfo{author}{Sharma, A.K.}, \bibinfo{author}{Chanderwal, N.},
+  \bibinfo{author}{Tyagi, S.}, \bibinfo{author}{Upadhyay, P.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Future of AI in Medical Imaging}.
+\newblock \bibinfo{publisher}{IGI Global}.
+\newblock \URLprefix
+  \url{https://books.google.com/books?hl=en&lr=&id=sGH7EAAAQBAJ&oi=fnd&pg=PP1&dq=AI+health+scans:+Is+it+safe%3F+AIIMS+Delhi+concerns&ots=Mko5Hb3YCV&sig=GXYqGZVqlZEpPyKKmTWmyPRrK4Y}.
+%Type = Misc
+\bibitem[{Storley(2024)}]{storley2024}
+\bibinfo{author}{Storley, S.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Digital scribes: A possible solution for provider
+  burnout by reducing provider workload}.
+\newblock \URLprefix
+  \url{https://idun.augsburg.edu/cgi/viewcontent.cgi?article=2590&context=etd}.
+%Type = Article
+\bibitem[{Varghese et~al.(2024)Varghese, Harrison, O’Grady and
+  Topol}]{varghese2024}
+\bibinfo{author}{Varghese, C.}, \bibinfo{author}{Harrison, E.M.},
+  \bibinfo{author}{O’Grady, G.}, \bibinfo{author}{Topol, E.J.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Artificial intelligence in surgery}.
+\newblock \bibinfo{journal}{Nature medicine} \bibinfo{volume}{30},
+  \bibinfo{pages}{1257--1268}.
+\newblock \URLprefix \url{https://www.nature.com/articles/s41591-024-02970-3}.
+%Type = Article
+\bibitem[{Varnosfaderani(2024)}]{varnosfaderani2024}
+\bibinfo{author}{Varnosfaderani, S.M.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{The role of ai in hospitals and clinics: transforming
+  clinical decision-making and operations}.
+\newblock \bibinfo{journal}{Future Healthcare Journal} \URLprefix
+  \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11047988/}.
+
+\end{thebibliography}
